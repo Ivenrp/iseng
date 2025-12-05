@@ -1,0 +1,18 @@
+[
+  {
+    "pertanyaan": "Ketika menghadapi masalah sulit, apa yang biasanya kamu lakukan?",
+    "opsi": ["Mencari solusi logis", "Bertanya ke orang lain", "Mengikuti intuisi", "Menunggu waktu yang tepat"]
+  },
+  {
+    "pertanyaan": "Mata pelajaran apa yang paling kamu sukai di sekolah?",
+    "opsi": ["Matematika", "Bahasa Indonesia", "Seni dan Desain", "Olahraga"]
+  },
+  {
+    "pertanyaan": "Kamu lebih suka bekerja di?",
+    "opsi": ["Laboratorium / komputer", "Lapangan / sosial", "Kreatif / seni", "Bisnis / kantor"]
+  },
+  {
+    "pertanyaan": "Kalau disuruh presentasi, kamu merasa?",
+    "opsi": ["Percaya diri", "Gugup tapi bisa", "Lebih suka kerja di balik layar", "Senang karena bisa tampil"]
+  }
+]

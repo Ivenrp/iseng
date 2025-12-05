@@ -1,0 +1,95 @@
+/* === Global Reset === */
+body {
+    background: #f2f5fa;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* === Card Style === */
+.card {
+    border-radius: 14px;
+    border: none;
+    background: #ffffff;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+    transition: 0.25s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+}
+
+/* === Navbar Styling === */
+.navbar {
+    border-bottom: 3px solid #007bff;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+
+/* === Button Styling === */
+.btn-primary {
+    background: #007bff;
+    border-radius: 8px;
+    border: none;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background: #0056cc;
+}
+
+.btn-secondary, 
+.btn-dark {
+    border-radius: 8px;
+}
+
+/* === Input Styling === */
+.form-control, .form-select {
+    border-radius: 8px;
+    padding: 9px 12px;
+    border: 1.5px solid #ced4da;
+}
+
+.form-control:focus, 
+.form-select:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 4px rgba(0, 123, 255, 0.45);
+}
+
+/* === Table === */
+table {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+thead {
+    background: #007bff;
+    color: white;
+}
+
+table tr:hover {
+    background: #f1f7ff;
+}
+
+/* === Alert Box === */
+.alert {
+    border-radius: 10px;
+}
+
+.alert-success {
+    background: #e6f6ea;
+    border-left: 5px solid #28a745;
+}
+
+/* === Smooth Page Animation === */
+.container {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}

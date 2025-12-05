@@ -1,0 +1,22 @@
+{% extends "layout.html" %} {% block content %}
+<h3 class="mb-3">Dashboard Admin</h3>
+
+<a href="/data" class="btn btn-secondary mb-3">Lihat Dataset</a>
+
+<div class="card p-4 shadow">
+  <h5>Upload Dataset Baru</h5>
+  <form method="POST" enctype="multipart/form-data">
+    <div class="mb-3">
+      <label>File CSV</label>
+      <input
+        type="file"
+        name="file"
+        class="form-control"
+        accept=".csv"
+        required
+      />
+    </div>
+    <button class="btn btn-primary">Upload</button>
+  </form>
+</div>
+{% endblock %}

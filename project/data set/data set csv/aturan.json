@@ -1,0 +1,47 @@
+{
+  "rules": [
+    {
+      "id": 1,
+      "conditions": [
+        {"field": "math", "op": ">", "value": 80},
+        {"field": "interest", "op": "==", "value": "sains"}
+      ],
+      "conclusion": "Teknik / Informatika",
+      "explanation": "Nilai matematika tinggi dan minat sains → cocok jurusan Teknik/Informatika"
+    },
+    {
+      "id": 2,
+      "conditions": [
+        {"field": "writing", "op": ">", "value": 80},
+        {"field": "interest", "op": "==", "value": "bahasa"}
+      ],
+      "conclusion": "Komunikasi / Sastra",
+      "explanation": "Kemampuan menulis tinggi dan minat bahasa → cocok jurusan Komunikasi/Sastra"
+    },
+    {
+      "id": 3,
+      "conditions": [
+        {"field": "interest", "op": "==", "value": "seni"}
+      ],
+      "conclusion": "Desain / DKV",
+      "explanation": "Minat seni → cocok jurusan Desain/DKV"
+    },
+    {
+      "id": 4,
+      "conditions": [
+        {"field": "math", "op": "<", "value": 60},
+        {"field": "reading", "op": "<", "value": 60}
+      ],
+      "conclusion": "Bisnis / Manajemen",
+      "explanation": "Nilai dasar rendah → jurusan yang cenderung praktis/umum"
+    },
+    {
+      "id": 5,
+      "conditions": [
+        {"field": "interest", "op": "==", "value": "umum"}
+      ],
+      "conclusion": "Manajemen",
+      "explanation": "Minat umum → jurusan Manajemen"
+    }
+  ]
+}

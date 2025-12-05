@@ -1,0 +1,57 @@
+{% extends "layout.html" %} {% block content %}
+<div class="row justify-content-center">
+  <div class="col-md-6">
+    <div class="card p-4 shadow">
+      <h4 class="mb-3">Masukkan Nilai dan Minat</h4>
+
+      <form method="POST">
+        <div class="mb-2">
+          <label>Nilai Matematika</label>
+          <input name="math" type="number" class="form-control" required />
+        </div>
+
+        <div class="mb-2">
+          <label>Nilai Membaca</label>
+          <input name="reading" type="number" class="form-control" required />
+        </div>
+
+        <div class="mb-2">
+          <label>Nilai Menulis</label>
+          <input name="writing" type="number" class="form-control" required />
+        </div>
+
+        <div class="mb-2">
+          <label>Minat</label>
+          <select name="interest" class="form-select">
+            <option value="sains">Sains</option>
+            <option value="bahasa">Bahasa</option>
+            <option value="seni">Seni</option>
+            <option value="umum">Umum</option>
+          </select>
+        </div>
+
+        <button class="btn btn-primary w-100">Proses</button>
+      </form>
+
+      {% if hasil %}
+      <div class="mt-4 alert alert-success">
+        <h5>Hasil Rekomendasi</h5>
+        <p><strong>{{ hasil }}</strong></p>
+
+        {% if explanation %}
+        <small>{{ explanation }}</small>
+        {% endif %} {% if matched %}
+        <hr />
+        <p>Aturan yang cocok:</p>
+        <ul>
+          {% for m in matched %}
+          <li>{{ m }}</li>
+          {% endfor %}
+        </ul>
+        {% endif %}
+      </div>
+      {% endif %}
+    </div>
+  </div>
+</div>
+{% endblock %}

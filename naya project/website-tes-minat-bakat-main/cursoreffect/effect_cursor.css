@@ -1,0 +1,41 @@
+/* 1. STYLING DASAR & TEKS */
+
+* {
+    cursor: none;
+}
+
+body {
+    background-color: #ffffff;
+    color: #111111;
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    overflow: hidden;
+}
+
+/* Konten untuk demo */
+.container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h1 {
+    font-size: 10vw;
+    font-weight: 900;
+    text-align: center;
+}
+
+/* 2. CSS UNTUK KURSOR */
+
+.cursor {
+    position: fixed;
+    background: #2128bd;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border-radius: 50%;
+    user-select: none;
+    pointer-events: none;
+    z-index: 10000;
+    mix-blend-mode: difference;
+}

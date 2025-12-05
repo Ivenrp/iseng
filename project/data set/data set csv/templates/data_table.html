@@ -1,0 +1,25 @@
+{% extends "layout.html" %} {% block content %}
+<h3 class="mb-3">Dataset Tersimpan</h3>
+
+<table class="table table-bordered table-striped">
+  <thead>
+    <tr>
+      {% for col in columns %}
+      <th>{{ col }}</th>
+      {% endfor %}
+    </tr>
+  </thead>
+
+  <tbody>
+    {% for row in data %}
+    <tr>
+      {% for col in columns %}
+      <td>{{ row[col] }}</td>
+      {% endfor %}
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+
+<a href="/admin" class="btn btn-dark">Kembali</a>
+{% endblock %}
